@@ -19,7 +19,7 @@ Every tool we craft, every system we design, every line of code we commit is a s
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/coven-terminal.png">
-  <source type="image/webp" srcset="./assets/coven-terminal.webp">
+  <source type="image/webp" srcset="./assets/coven-terminal.webp?">
   <img src="./assets/coven-terminal.png" width="100%" alt="BunsDev — Val Alexander builds OpenCoven for portable AI familiars. AI that can stay.">
 </picture>
 
