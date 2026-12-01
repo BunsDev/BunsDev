@@ -24,56 +24,48 @@ Every tool we craft, every system we design, every line of code we commit is a s
 
 ## Featured Projects
 
+I build OpenCoven from the protocol up: Psyche records how agent work happened, Coven runs it locally, and the apps give you a place to steer it.
+
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/OpenCoven/cast-codes">CastCodes</a> · Desktop</h3>
-      <p>Open a local project and move between the terminal, editor, and diff without leaving the workspace. On Linux, choose a native package or an AppImage.</p>
-      <p><a href="https://github.com/OpenCoven/cast-codes#install-on-linux"><strong>Install on Linux →</strong></a> · <a href="https://github.com/OpenCoven/cast-codes#build">Build from source</a></p>
+      <h3><a href="https://github.com/OpenCoven/psyche">Psyche</a> · Protocol</h3>
+      <p>I’m building a protocol for agent work that can be traced and recovered. Psyche gives tasks, approvals, and receipts durable identities across restarts. The protocol is pre-1.0.</p>
+      <p><a href="https://github.com/OpenCoven/psyche/blob/main/docs/ARCHITECTURE.md"><strong>Protocol architecture →</strong></a> · <a href="https://github.com/OpenCoven/psyche#quick-start">Quick start</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/OpenCoven/psyche-build">Psyche Build</a> · Desktop</h3>
+      <p>Run coding agents in parallel terminal lanes with separate Git worktrees. Inspect changes and hand work off from one workspace. Early macOS builds are available.</p>
+      <p><a href="https://github.com/OpenCoven/psyche-build/releases"><strong>macOS releases →</strong></a> · <a href="https://github.com/OpenCoven/psyche-build#quick-start">Quick start</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/OpenCoven/coven-cave">Coven Cave</a> · Desktop</h3>
+      <p>A control room for local agent sessions, familiar chats, and project work. Review GitHub activity, track tasks, and revisit session history in one app.</p>
+      <p><a href="https://github.com/OpenCoven/coven-cave/releases"><strong>Desktop downloads →</strong></a> · <a href="https://github.com/OpenCoven/coven-cave#what-it-does">Features</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/OpenCoven/chat">Coven Chat</a> · Desktop</h3>
+      <p>A dedicated chat app for your familiars. Each familiar has an ongoing conversation, with live agent activity powered by the Coven CLI. No Cave pairing needed.</p>
+      <p><a href="https://github.com/OpenCoven/chat/releases"><strong>Desktop prereleases →</strong></a> · <a href="https://github.com/OpenCoven/chat#first-run-setup">First-run setup</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/OpenCoven/coven">Coven</a> · Local runtime</h3>
+      <p>Launch Codex, Claude Code, or GitHub Copilot CLI inside a defined project. Coven keeps session state and lets clients observe and reconnect to the work.</p>
+      <p><a href="https://docs.opencoven.ai/docs/guide/getting-started"><strong>Getting started →</strong></a> · <a href="https://github.com/OpenCoven/coven/blob/main/docs/ROADMAP.md">Public roadmap</a></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/OpenCoven/coven-code">Coven Code</a> · Terminal</h3>
-      <p>Work with Claude or Codex in your terminal. Fork a conversation to try another approach, then inspect the changes in the built-in diff viewer.</p>
-      <p><a href="https://github.com/OpenCoven/coven-code#getting-started"><strong>Install with the Coven CLI →</strong></a> · <a href="https://github.com/OpenCoven/coven-code#manual-install">Choose a binary</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/OpenCoven/coven-github">Coven GitHub</a> · GitHub App</h3>
-      <p>Assign an issue to your familiar and follow its progress in GitHub Checks. When the session produces commits, the app opens a draft pull request for you to review.</p>
-      <p><a href="https://github.com/OpenCoven/coven-github/blob/main/docs/demo.md"><strong>Try the offline demo →</strong></a> · <a href="https://github.com/OpenCoven/coven-github/blob/main/docs/architecture.md">Explore the architecture</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/OpenCoven/coven-cave">Coven Cave</a></h3>
-      <p>A native desktop and mobile control room for familiars, local agent sessions, tasks, memory, GitHub triage, workflows, and phone handoff.</p>
-      <p>
-        <a href="https://github.com/OpenCoven/coven-cave/releases/latest"><img src="https://img.shields.io/badge/Download-7C3AED?style=flat-square&logo=tauri&logoColor=white" alt="Download Coven Cave" /></a>
-        <a href="https://github.com/OpenCoven/coven-cave"><img src="https://img.shields.io/badge/Code-0B0714?style=flat-square&logo=github&logoColor=A78BFA" alt="Coven Cave source code" /></a>
-      </p>
-      <p><code>Next.js</code> <code>React</code> <code>Tauri</code> <code>SwiftUI</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/OpenCoven/coven">Coven</a></h3>
-      <p>Local harness infrastructure for project-scoped coding-agent sessions. Run multiple harnesses inside explicit boundaries with observable, persistent session state.</p>
-      <p>
-        <a href="https://docs.opencoven.ai"><img src="https://img.shields.io/badge/Docs-7C3AED?style=flat-square&logo=readthedocs&logoColor=white" alt="Coven documentation" /></a>
-        <a href="https://github.com/OpenCoven/coven"><img src="https://img.shields.io/badge/Code-0B0714?style=flat-square&logo=github&logoColor=A78BFA" alt="Coven source code" /></a>
-      </p>
-      <p><code>Rust</code> <code>TypeScript</code> <code>SQLite</code> <code>IPC</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/openclaw/openclaw">OpenClaw</a></h3>
-      <p>A personal AI assistant you run on your own devices. It connects to the channels you already use, supports voice and live Canvas experiences, and keeps the runtime under your control.</p>
-      <p>
-        <a href="https://openclaw.ai"><img src="https://img.shields.io/badge/Website-7C3AED?style=flat-square&logo=safari&logoColor=white" alt="OpenClaw website" /></a>
-        <a href="https://github.com/openclaw/openclaw"><img src="https://img.shields.io/badge/Code-0B0714?style=flat-square&logo=github&logoColor=A78BFA" alt="OpenClaw source code" /></a>
-      </p>
-      <p><code>TypeScript</code> <code>Node.js</code> <code>AI</code> <code>Local-first</code></p>
+      <p>A Rust terminal coding agent for Claude and Codex. Branch a conversation to try another approach, then inspect changes in the built-in diff viewer. Maintained by OpenCoven as a fork of Claurst.</p>
+      <p><a href="https://github.com/OpenCoven/coven-code#getting-started"><strong>Install with Coven →</strong></a> · <a href="https://github.com/OpenCoven/coven-code/releases">Release archives</a></p>
     </td>
   </tr>
 </table>
+
+**From the archive:** [CastCodes](https://github.com/OpenCoven/cast-codes) was an earlier local coding workspace. Development continues in [Psyche Build](https://github.com/OpenCoven/psyche-build).
 
 ---
 
