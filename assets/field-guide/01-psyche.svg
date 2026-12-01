@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="372" viewBox="0 0 760 372" role="img" aria-labelledby="title desc">
+<title id="title">Psyche field note: the action ran. The acknowledgment vanished.</title>
+<desc id="desc">An experimental demo follows a recorded request through one execution. A trusted receipt verifies one request. A separate lost acknowledgment goes to reconciliation with no replay.</desc>
+<defs>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#211d2b" stroke-width="1"/></pattern>
+  <radialGradient id="wash" cx="12%" cy="0%" r="75%"><stop stop-color="#2b2041"/><stop offset="1" stop-color="#131117"/></radialGradient>
+  <clipPath id="frame"><rect x="1" y="1" width="758" height="370" rx="19"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="760" height="372" fill="url(#wash)"/>
+<rect width="760" height="372" fill="url(#grid)"/>
+<path d="M32 65H728M32 316H728" stroke="#40364e"/>
+<g font-family="ui-monospace, Consolas, monospace" font-size="17" letter-spacing="1.3" font-weight="700">
+ <text x="33" y="43" fill="#d1b5ff">01 / PSYCHE</text>
+ <text x="728" y="43" fill="#d0c6db" text-anchor="end">OPERATOR DEMO</text>
+</g>
+<g font-family="Georgia, serif" font-size="38" fill="#fff8ef">
+ <text x="32" y="117">The action ran.</text><text x="32" y="162">The acknowledgment vanished.</text>
+</g>
+<path d="M58 213H325M325 213H380V272H440M380 213H440" fill="none" stroke="#a88ddd" stroke-width="2"/>
+<circle cx="58" cy="213" r="6" fill="#d1b5ff"/><circle cx="280" cy="213" r="6" fill="#d1b5ff"/>
+<rect x="440" y="192" width="288" height="42" rx="9" fill="#241f31" stroke="#665380"/>
+<rect x="440" y="251" width="288" height="42" rx="9" fill="#2b221b" stroke="#94704f"/>
+<g font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="700">
+ <text x="33" y="250" fill="#f6effd">REQUEST</text><text x="244" y="250" fill="#f6effd">RUN ONCE</text>
+ <text x="458" y="221" fill="#e2cdfc">RECEIPT VERIFIED</text><text x="458" y="280" fill="#f5cba4">RECONCILE</text>
+ <text x="710" y="280" fill="#f5cba4" text-anchor="end" font-size="16">NO REPLAY</text>
+</g>
+<text x="33" y="349" font-family="ui-monospace, Consolas, monospace" font-size="17" fill="#d0c6db" letter-spacing="1">EXPERIMENTAL / SYNTHETIC HANDLERS</text>
+</g>
+<rect x="1" y="1" width="758" height="370" rx="19" fill="none" stroke="#514364" stroke-width="2"/>
+</svg>

@@ -1,4 +1,4 @@
-<h1 align="center" width="100%">Val Alexander ✦</h1>
+<h1 align="center">Val Alexander ✦</h1>
 <p align="center">
  <a href="https://discord.gg/opencoven">Discord</a> ✦
  <a href="https://x.com/OpenCvn">@OpenCvn</a> ✦
@@ -11,7 +11,65 @@
   <source type="image/webp" srcset="./assets/coven-terminal.webp">
   <img src="./assets/coven-terminal.png" width="100%" alt="BunsDev — Val Alexander builds OpenCoven for portable AI familiars. A violet dragon with sparkling scales breathes rainbow fire. AI that can stay.">
 </picture>
-<h3 align="center">The future is not given — it is made.</h3> <br/>
+
+> I build tools for AI that can stay. Here’s how they think, work, and keep their receipts.
+
+## Field notes · Selected work
+
+### 01 / [Psyche](https://github.com/OpenCoven/psyche)
+**I want to be able to ask what happened after the process is gone.**
+
+[![Psyche operator demo diagram: a recorded request runs once. A trusted receipt verifies one request; a lost acknowledgment sends a separate request to reconciliation without replay.](assets/field-guide/01-psyche.svg)](https://github.com/OpenCoven/psyche/blob/070f8c74357c1d78bfbcc59745034c1b48b028ec/profiles/operator-demo/README.md)
+
+In this pre-1.0 operator demo, a synthetic handler runs once and its acknowledgment never arrives. A fresh Psyche process reopens the record. The outcome needs reconciliation, and `redispatch=false`. In the separate, acknowledged example, Psyche verifies a trusted receipt. The demo shows why I keep **“did it run?”** separate from **“can we prove it?”**
+
+[Read the operator demo ↗](https://github.com/OpenCoven/psyche/blob/070f8c74357c1d78bfbcc59745034c1b48b028ec/profiles/operator-demo/README.md) · [Protocol architecture](https://github.com/OpenCoven/psyche/blob/main/docs/ARCHITECTURE.md)
+
+### 02 / [Psyche Build](https://github.com/OpenCoven/psyche-build)
+**Parallel work should be visible before it becomes a merge.**
+
+![Psyche Build workflow diagram. Two separate worktree lanes meet at diff review.](assets/field-guide/02-build.svg)
+
+Give agents separate terminal lanes and Git worktrees. Compare the diffs before bringing anything together. The diagram shows the workflow; early macOS builds are available.
+
+[macOS releases ↗](https://github.com/OpenCoven/psyche-build/releases) · [Try it from source](https://github.com/OpenCoven/psyche-build#quick-start)
+
+### 03 / [Coven Cave](https://github.com/OpenCoven/coven-cave)
+**A control room should tell you how fresh its information is.**
+
+<a href="https://github.com/OpenCoven/coven-cave/blob/36e930793e2bb94f09c9fc7911b0454f637d6901/screenshots/home.png"><img src="assets/field-guide/03-cave-home.webp" width="760" alt="Detail from Cave’s Home screen: local connection status, refresh controls, and separate Needs you and Reported work sections."></a>
+
+A detail from the v0.5.23 release tag. Home separates what needs you from the work it’s observed, and shows when it last heard from Coven. I walked through the dashboard change in the packaged app with VoiceOver.
+
+[My dashboard walkthrough ↗](https://github.com/OpenCoven/coven-cave/issues/6403#issuecomment-7273862969) · [Desktop downloads](https://github.com/OpenCoven/coven-cave/releases)
+
+### 04 / [Coven Chat](https://github.com/OpenCoven/chat)
+**Give the conversation the room. Keep the familiar one glance away.**
+
+![Coven Chat layout diagram: the familiar list and inspector flank the ongoing conversation.](assets/field-guide/04-chat.svg)
+
+Each familiar gets one ongoing conversation. The transcript and composer stay central; the familiar list and inspector can tuck away. Chat uses the local Coven CLI and doesn’t need a Cave pairing.
+
+[Desktop prereleases ↗](https://github.com/OpenCoven/chat/releases) · [First-run setup](https://github.com/OpenCoven/chat#first-run-setup)
+
+### 05 / At the prompt
+
+**[Coven](https://github.com/OpenCoven/coven) · Local runtime**  
+Run `coven doctor` to see whether your local setup and harness are ready. Coven launches the coding-agent CLI you choose and records its sessions locally. [First recorded session ↗](https://docs.opencoven.ai/docs/guide/getting-started)
+
+**[Coven Code](https://github.com/OpenCoven/coven-code) · Rust terminal UI**  
+Use `coven engine install` to install Coven’s managed terminal engine. Try a second approach by branching a conversation, then inspect the changes in the diff viewer. Maintained by OpenCoven as a fork of [Claurst](https://github.com/Kuberwastaken/claurst). [Getting started ↗](https://github.com/OpenCoven/coven-code#getting-started)
+
+**Earlier work:** [CastCodes](https://github.com/OpenCoven/cast-codes), an earlier local coding workspace.
+
+---
+
+## About the work
+
+<details>
+<summary>Why I build OpenCoven</summary>
+
+<p><strong>The future is not given — it is made.</strong></p>
 <p>Every tool we craft, every system we design, every line of code we commit is a small act of intention: a choice about what kind of world we want to inhabit. We choose one where technology extends human agency rather than replacing it, where power is distributed rather than concentrated, and where the things we build outlast the moment that produced them.
 </p>
 
@@ -19,75 +77,11 @@
 
 > *Bruxae extremae, cum familiaribus alis, initium radicis. Summon Dolls, not Marionnettes.*
 
----
+</details>
 
-## Featured Projects
-> *Build OpenCoven from the protocol up: Psyche records how agent work happened, Coven runs it locally, and the apps steer it.*
+### Let’s connect
 
-<table>
-  <tr>
-    <td width="40%" valign="top">
-      <h3><a href="https://github.com/OpenCoven/psyche">Psyche | Protocol</a></h3>
-      <p>I’m building a protocol for agent work that can be traced and recovered. Psyche gives tasks, approvals, and receipts durable identities across restarts. The protocol is pre-1.0.</p>
-      <p><a href="https://github.com/OpenCoven/psyche/blob/main/docs/ARCHITECTURE.md"><strong>Architecture →</strong></a> · <a href="https://github.com/OpenCoven/psyche#quick-start">Quick start</a></p>
-    </td>
-    <td width="60%" valign="top">
-      <h3><a href="https://github.com/OpenCoven/psyche-build">Psyche Build | Desktop</a></h3>
-      <p>Run coding agents in parallel terminal lanes with separate Git worktrees. Inspect changes and hand work off from one workspace. Early macOS builds are available.</p>
-      <p><a href="https://github.com/OpenCoven/psyche-build/releases"><strong>Releases →</strong></a> · <a href="https://github.com/OpenCoven/psyche-build#quick-start">Quick start</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/OpenCoven/coven-cave">Cave | Desktop</a></h3>
-      <p>A control room for local agent sessions, familiar chats, and project work. Review GitHub activity, track tasks, and revisit session history in one app.</p>
-      <p><a href="https://github.com/OpenCoven/coven-cave/releases"><strong>Downloads →</strong></a> · <a href="https://github.com/OpenCoven/coven-cave#what-it-does">Features</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/OpenCoven/chat">Chat | Desktop</a></h3>
-      <p>A dedicated chat app for your familiars. Each familiar has an ongoing conversation, with live agent activity powered by the Coven CLI. No Cave pairing needed.</p>
-      <p><a href="https://github.com/OpenCoven/chat/releases"><strong>Prereleases →</strong></a> · <a href="https://github.com/OpenCoven/chat#first-run-setup">First-run setup</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/OpenCoven/coven">Coven | Runtime</a></h3>
-      <p>Launch Codex, Claude Code, or GitHub Copilot CLI inside a defined project. Coven keeps session state and lets clients observe and reconnect to the work.</p>
-      <p><a href="https://docs.opencoven.ai/docs/guide/getting-started"><strong>Getting started →</strong></a> · <a href="https://github.com/OpenCoven/coven/blob/main/docs/ROADMAP.md">Public roadmap</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/OpenCoven/coven-code">Coven | Terminal</a></h3>
-      <p>A Rust terminal coding agent for Claude and Codex. Branch a conversation to try another approach, then inspect changes in the built-in diff viewer. Maintained by OpenCoven as a fork of Claurst.</p>
-      <p><a href="https://github.com/OpenCoven/coven-code#getting-started"><strong>Install with Coven →</strong></a> · <a href="https://github.com/OpenCoven/coven-code/releases">Release archives</a></p>
-    </td>
-  </tr>
-</table>
-
-**From the archive:** [CastCodes](https://github.com/OpenCoven/cast-codes) was an earlier local coding workspace. Development continues in [Psyche Build](https://github.com/OpenCoven/psyche-build).
-
----
-
-## GitHub Stats
-
-<!-- <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=BunsDev&show_icons=true&include_all_commits=true&count_private=true&bg_color=0D0718&title_color=A78BFA&text_color=EDE9FE&icon_color=8B5CF6&border_color=6D28D9" alt="BunsDev GitHub stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BunsDev&layout=compact&langs_count=8&bg_color=0D0718&title_color=A78BFA&text_color=EDE9FE&border_color=6D28D9" alt="BunsDev top languages" />
-</div> -->
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=BunsDev&background=0D0718&border=6D28D9&stroke=6D28D9&ring=A78BFA&fire=8B5CF6&currStreakNum=EDE9FE&sideNums=EDE9FE&currStreakLabel=A78BFA&sideLabels=A78BFA&dates=C4B5FD" 
-   alt="BunsDev GitHub streak" />
-</div>
-
----
-
-## Let\'s Connect
-
-<p align="center">
-  <a href="https://x.com/BunsDev"><img src="https://img.shields.io/badge/X-0B0714?style=for-the-badge&logo=x&logoColor=A78BFA" alt="X" /></a>
-  <a href="https://BunsDev.com"><img src="https://img.shields.io/badge/BunsDev.com-7C3AED?style=for-the-badge&logo=safari&logoColor=white" alt="BunsDev website" /></a>
-  <a href="https://discord.gg/opencoven"><img src="https://img.shields.io/badge/Discord-6D28D9?style=for-the-badge&logo=discord&logoColor=white" alt="OpenCoven Discord" /></a>
-</p>
+[Personal site](https://BunsDev.com) · [OpenCoven](https://opencoven.ai) · [@BunsDev](https://x.com/BunsDev) · [Discord](https://discord.gg/opencoven)
 
 <p align="center">
   <img src="assets/quote-banner.svg" alt="We build in the open. We hold ourselves accountable to outcomes, not just outputs. We build what we wish already existed — and in a way we won't be ashamed of later. — Val Alexander" width="100%" />
