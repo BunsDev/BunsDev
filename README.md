@@ -1,4 +1,4 @@
-# Val Alexander ✦
+<h1 align="center" width="100%">Val Alexander ✦</h1>
 <p align="center">
  <a href="https://discord.gg/opencoven">Discord</a> ✦
  <a href="https://x.com/OpenCvn">@OpenCvn</a> ✦
