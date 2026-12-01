@@ -6,22 +6,18 @@
  <a href="https://BunsDev.com">BunsDev.com</a> ✦
  <a href="https://opencoven.ai">OpenCoven</a>
 </p>
-
-The future is not given — it is made.
-
-Every tool we craft, every system we design, every line of code we commit is a small act of intention: a choice about what kind of world we want to inhabit. We choose one where technology extends human agency rather than replacing it, where power is distributed rather than concentrated, and where the things we build outlast the moment that produced them.
-
-**OpenCoven** is that commitment in practice. An open ecosystem for persistent AI familiars — agents with names, memory, and purpose. Infrastructure you own, inspect, and extend. A workspace that accumulates power *alongside* you, not against you.
-
-> *Bruxae extremae, cum familiaribus alis, initium radicis. Summon Dolls, not Marionnettes.*
-
----
-
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/coven-terminal.png">
   <source type="image/webp" srcset="./assets/coven-terminal.webp">
   <img src="./assets/coven-terminal.png" width="100%" alt="BunsDev — Val Alexander builds OpenCoven for portable AI familiars. A violet dragon with sparkling scales breathes rainbow fire. AI that can stay.">
 </picture>
+<p>
+The future is not given — it is made.
+Every tool we craft, every system we design, every line of code we commit is a small act of intention: a choice about what kind of world we want to inhabit. We choose one where technology extends human agency rather than replacing it, where power is distributed rather than concentrated, and where the things we build outlast the moment that produced them.
+</p>
+**OpenCoven** is that commitment in practice. An open ecosystem for persistent AI familiars — agents with names, memory, and purpose. Infrastructure you own, inspect, and extend. A workspace that accumulates power *alongside* you, not against you.
+
+> *Bruxae extremae, cum familiaribus alis, initium radicis. Summon Dolls, not Marionnettes.*
 
 ---
 
