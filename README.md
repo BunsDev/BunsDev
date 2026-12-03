@@ -18,26 +18,7 @@ I build [OpenCoven](https://opencoven.ai) for people who want AI they can keep: 
 
 ## Latest Obsessions ♥
 
-<p align="center">
-  <a href="https://github.com/OpenCoven/psyche">
-    <img src="assets/profile-bento/psyche.svg" width="66%" height="100%" alt="Psyche: An experimental protocol for tasks, approvals, and receipts across restarts."></a> <a href="https://github.com/OpenCoven/psyche-build"></img>
-      <img src="assets/profile-bento/psyche-build.svg" width="33.33%" height="100%" alt="Psyche Build: Parallel coding agents. Separate Git worktrees."></img>
-    </a>
-</p>
-<p align="center">
-  <a href="https://github.com/OpenCoven/coven">
-    <img src="assets/profile-bento/coven.svg" width="33.33%" height="100%" alt="Coven: Run local coding agents. Reconnect to the work."></a> <a href="https://github.com/OpenCoven/coven-cave">
-      <img src="assets/profile-bento/cave.svg" width="66%" height="100%" alt="Coven Cave: One desktop workspace for projects, local agent sessions, and familiar chats.">
-    </a>
-</p>
-<p align="center">
-  <a href="https://github.com/OpenCoven/chat">
-    <img src="assets/profile-bento/chat.svg" width="66%" height="100%" alt="Coven Chat: One ongoing conversation for each familiar.">
-  </a>
-  <a href="https://github.com/OpenCoven/coven-code">
-    <img src="assets/profile-bento/code.svg" width="33.33%" height="100%" alt="Coven Code: Branch conversations and review diffs in a Rust terminal.">      
-  </a>
-</p>
+<p align="center"><a href="https://github.com/OpenCoven/psyche"><img src="assets/profile-bento/psyche.svg" width="66%" alt="Psyche: An experimental protocol for tasks, approvals, and receipts across restarts." /></a><a href="https://github.com/OpenCoven/psyche-build"><img src="assets/profile-bento/psyche-build.svg" width="34%" alt="Psyche Build: Parallel coding agents. Separate Git worktrees." /></a><br /><a href="https://github.com/OpenCoven/coven"><img src="assets/profile-bento/coven.svg" width="34%" alt="Coven: Run local coding agents. Reconnect to the work." /></a><a href="https://github.com/OpenCoven/coven-cave"><img src="assets/profile-bento/cave.svg" width="66%" alt="Coven Cave: One desktop workspace for projects, local agent sessions, and familiar chats." /></a><br /><a href="https://github.com/OpenCoven/chat"><img src="assets/profile-bento/chat.svg" width="50%" alt="Coven Chat: One ongoing conversation for each familiar." /></a><a href="https://github.com/OpenCoven/coven-code"><img src="assets/profile-bento/code.svg" width="50%" alt="Coven Code: Branch conversations and review diffs in a Rust terminal." /></a></p>
 
 <details>
 <summary>Project descriptions and quick links</summary>

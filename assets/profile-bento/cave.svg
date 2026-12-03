@@ -1,12 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="510" height="162" viewBox="0 0 510 162" role="img" aria-labelledby="card-title card-detail">
-  <title id="card-title">Coven Cave</title>
-  <desc id="card-detail">One desktop workspace for projects, local agent sessions, and familiar chats.</desc>
-  <defs><clipPath id="clip"><rect width="510" height="162" rx="15"/></clipPath></defs>
-  <rect x=".5" y=".5" width="509" height="161" rx="15" fill="#1D1B22" stroke="#40394A"/>
-  <path d="M511 31H387V102H511M387 55H511M419 55V102M446 77H489M446 88H472" clip-path="url(#clip)" fill="none" stroke="#9A8ECD" stroke-opacity=".25" stroke-width="1.2"/>
-  <text x="19" y="27" fill="#B3A7DC" font-family="monospace" font-size="11" letter-spacing="1">04 / WORKSPACE</text>
-  <text x="18" y="66" fill="#F4F1F7" font-family="system-ui, sans-serif" font-weight="650" font-size="31">Coven Cave</text>
-  <text x="19" y="92" fill="#CEC8D6" font-family="system-ui, sans-serif" font-size="15"><tspan x="19">One desktop workspace for projects,</tspan><tspan x="19" dy="19">local agent sessions, and familiar chats.</tspan></text>
-  <path d="M481 134h9v9m0-9-10 10" fill="none" stroke="#B3A7DC" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M19 140h19" stroke="#9A8ECD" stroke-width="2" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="178" viewBox="0 0 660 178" role="img" aria-labelledby="title desc">
+  <title id="title">Coven Cave</title>
+  <desc id="desc">One desktop workspace for projects, local agent sessions, and familiar chats.</desc>
+  <rect x="5.5" y="5.5" width="654" height="167" rx="16" fill="#1D1B22" stroke="#40394A"/>
+  <path d="M0 10H139V100H0ZM0 33H139M39 33V100M58 55H113M58 73H96" transform="translate(498 24)" fill="none" stroke="#9A8ECD" stroke-opacity=".24" stroke-width="1.25"/>
+  <text x="27" y="35" fill="#B3A7DC" font-family="monospace" font-size="12" letter-spacing="1.2">04 / WORKSPACE</text>
+  <text x="27" y="76" fill="#F4F1F7" font-family="system-ui, sans-serif" font-weight="650" font-size="35">Coven Cave</text>
+  <text x="27" y="106" fill="#CEC8D6" font-family="system-ui, sans-serif" font-size="17"><tspan x="27">One desktop workspace for projects,</tspan><tspan x="27" dy="22">local agent sessions, and familiar chats.</tspan></text>
+  <path d="M620 142h12v12m0-12-13 13" fill="none" stroke="#B3A7DC" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M27 152h20" stroke="#9A8ECD" stroke-width="2" stroke-linecap="round"/>
 </svg>
