@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="162" viewBox="0 0 510 162" role="img" aria-labelledby="card-title card-detail">
+  <title id="card-title">Psyche</title>
+  <desc id="card-detail">An experimental protocol for tasks, approvals, and receipts across restarts.</desc>
+  <defs><clipPath id="clip"><rect width="510" height="162" rx="15"/></clipPath></defs>
+  <rect x=".5" y=".5" width="509" height="161" rx="15" fill="#1D1B22" stroke="#40394A"/>
+  <path d="M516 33H446V102H397M479 33V75H435M446 102V149M397 102V126" clip-path="url(#clip)" fill="none" stroke="#9A8ECD" stroke-opacity=".25" stroke-width="1.2"/>
+  <text x="19" y="27" fill="#B3A7DC" font-family="monospace" font-size="11" letter-spacing="1">01 / ORCHESTRATION</text>
+  <text x="18" y="66" fill="#F4F1F7" font-family="system-ui, sans-serif" font-weight="650" font-size="31">Psyche</text>
+  <text x="19" y="92" fill="#CEC8D6" font-family="system-ui, sans-serif" font-size="15"><tspan x="19">An experimental protocol for tasks,</tspan><tspan x="19" dy="19">approvals, and receipts across restarts.</tspan></text>
+  <path d="M481 134h9v9m0-9-10 10" fill="none" stroke="#B3A7DC" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M19 140h19" stroke="#9A8ECD" stroke-width="2" stroke-linecap="round"/>
+</svg>

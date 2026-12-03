@@ -18,6 +18,13 @@ I build [OpenCoven](https://opencoven.ai) for people who want AI they can keep: 
 
 ## Featured projects
 
+<p align="center"><a href="https://github.com/OpenCoven/psyche"><img src="assets/profile-bento/psyche.svg" width="510" alt="Psyche: An experimental protocol for tasks, approvals, and receipts across restarts."></a> <a href="https://github.com/OpenCoven/psyche-build"><img src="assets/profile-bento/psyche-build.svg" width="242" alt="Psyche Build: Parallel coding agents. Separate Git worktrees."></a></p>
+<p align="center"><a href="https://github.com/OpenCoven/coven"><img src="assets/profile-bento/coven.svg" width="242" alt="Coven: Run local coding agents. Reconnect to the work."></a> <a href="https://github.com/OpenCoven/coven-cave"><img src="assets/profile-bento/cave.svg" width="510" alt="Coven Cave: One desktop workspace for projects, local agent sessions, and familiar chats."></a></p>
+<p align="center"><a href="https://github.com/OpenCoven/chat"><img src="assets/profile-bento/chat.svg" width="376" alt="Coven Chat: One ongoing conversation for each familiar."></a> <a href="https://github.com/OpenCoven/coven-code"><img src="assets/profile-bento/code.svg" width="376" alt="Coven Code: Branch conversations and review diffs in a Rust terminal."></a></p>
+
+<details>
+<summary>Project descriptions and quick links</summary>
+
 - **Psyche** · An experimental protocol for recording tasks, approvals, and receipts across restarts.
   - [Repository](https://github.com/OpenCoven/psyche) · [Walk through the demo](https://github.com/OpenCoven/psyche/blob/070f8c74357c1d78bfbcc59745034c1b48b028ec/profiles/operator-demo/README.md)
 
@@ -35,6 +42,8 @@ I build [OpenCoven](https://opencoven.ai) for people who want AI they can keep: 
 
 - **Coven Code** · A Rust terminal interface for branching conversations and reviewing diffs, built on [Claurst](https://github.com/Kuberwastaken/claurst).
   - [Repository](https://github.com/OpenCoven/coven-code) · [Browse terminal releases](https://github.com/OpenCoven/coven-code/releases)
+
+</details>
 
 ## Also in the studio
 
