@@ -10,11 +10,12 @@
   <img src="./assets/coven-terminal.png" width="100%" alt="A dragon with sparkling scales breathes rainbow fire across the OpenCoven terminal. The banner reads AI that can stay.">
 </picture>
 
-<h3 align="center">The future is not given — it is made.</h3>
-
-I build [OpenCoven](https://opencoven.ai) for people who want AI they can keep: familiars with a durable identity, work you can inspect, and permissions you control. I care about what happens after the demo: can you pick up the work tomorrow, see what changed, and decide what happens next?
-
-> *Summon Dolls, not Marionnettes.*
+<a href="https://opencoven.ai">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/profile-bento/manifesto-mobile.svg" />
+    <img src="assets/profile-bento/manifesto.svg" width="100%" alt="The future is not given — it is made. I build OpenCoven for people who want AI they can keep: familiars with a durable identity, work you can inspect, and permissions you control. I care about what happens after the demo: can you pick up the work tomorrow, see what changed, and decide what happens next? Summon Dolls, not Marionnettes. Explore OpenCoven." />
+  </picture>
+</a>
 
 ## Latest Obsessions ♥
 

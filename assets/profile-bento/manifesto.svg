@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="251" viewBox="0 0 1000 251" role="img" aria-labelledby="manifesto-title manifesto-detail">
+  <title id="manifesto-title">The future is not given — it is made.</title>
+  <desc id="manifesto-detail">I build OpenCoven for people who want AI they can keep: familiars with a durable identity, work you can inspect, and permissions you control. I care about what happens after the demo: can you pick up the work tomorrow, see what changed, and decide what happens next? Summon Dolls, not Marionnettes.</desc>
+  <rect x=".5" y=".5" width="999" height="250" rx="16" fill="#1D1B22" stroke="#40394A"/>
+  <path d="M0 34h26V9m0 25h29v23h19M26 34v40h20" transform="translate(888 18)" fill="none" stroke="#9A8ECD" stroke-opacity=".24" stroke-width="1.25"/>
+  <text x="29" y="31" fill="#B3A7DC" font-family="monospace" font-size="13" letter-spacing="1.7">OPENCOVEN  /  FOUNDER'S NOTE</text>
+  <text x="28" y="79" fill="#F4F1F7" font-family="system-ui, sans-serif" font-size="37" font-weight="650">The future is not given — it is made.</text>
+  <text x="29" y="112" fill="#CEC8D6" font-family="system-ui, sans-serif" font-size="19"><tspan x="29" dy="0">I build OpenCoven for people who want AI they can keep: familiars with a durable identity,</tspan><tspan x="29" dy="26">work you can inspect, and permissions you control. I care about what happens after the demo:</tspan><tspan x="29" dy="26">can you pick up the work tomorrow, see what changed, and decide what happens next?</tspan></text>
+  <path d="M29 194H971" stroke="#40394A"/>
+  <text x="29" y="219" fill="#B3A7DC" font-family="system-ui, sans-serif" font-size="17" font-style="italic">Summon Dolls, not Marionnettes.</text>
+  <text x="971" y="219" text-anchor="end" fill="#B3A7DC" font-family="monospace" font-size="13" letter-spacing=".45">Explore OpenCoven ↗</text>
+</svg>
