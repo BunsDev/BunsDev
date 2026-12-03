@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="40" viewBox="0 0 180 40" role="img">
+  <title>Claurst upstream</title>
+  <rect x=".5" y="2.5" width="179" height="35" rx="17.5" fill="#1D1B22" stroke="#40394A"/>
+  <text x="14" y="25" fill="#E8E1F0" font-family="system-ui, sans-serif" font-size="14" font-weight="570">Claurst upstream</text>
+  <path d="M154 16h9v9m0-9-10 10" fill="none" stroke="#B3A7DC" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
