@@ -18,23 +18,23 @@ I build [OpenCoven](https://opencoven.ai) for people who want AI they can keep: 
 
 ## Featured projects
 
-### 01 / Orchestrate the work
+- **Psyche** · An experimental protocol for recording tasks, approvals, and receipts across restarts.
+  - [Repository](https://github.com/OpenCoven/psyche) · [Walk through the demo](https://github.com/OpenCoven/psyche/blob/070f8c74357c1d78bfbcc59745034c1b48b028ec/profiles/operator-demo/README.md)
 
-**[Psyche](https://github.com/OpenCoven/psyche)** · An experimental protocol for recording tasks, approvals, and receipts across restarts. [Walk through the demo ↗](https://github.com/OpenCoven/psyche/blob/070f8c74357c1d78bfbcc59745034c1b48b028ec/profiles/operator-demo/README.md)
+- **Psyche Build** · Separate terminals and Git worktrees for parallel coding agents, with diffs you can review before merging.
+  - [Repository](https://github.com/OpenCoven/psyche-build) · [Early macOS builds](https://github.com/OpenCoven/psyche-build/releases)
 
-**[Psyche Build](https://github.com/OpenCoven/psyche-build)** · Separate terminals and Git worktrees for parallel coding agents, with diffs you can review before merging. [Early macOS builds ↗](https://github.com/OpenCoven/psyche-build/releases)
+- **Coven Cave** · A desktop workspace for projects, local agent sessions, and familiar chats.
+  - [Repository](https://github.com/OpenCoven/coven-cave) · [Download Cave](https://github.com/OpenCoven/coven-cave/releases)
 
-### 02 / Work with familiars
+- **Coven Chat** · One ongoing conversation per familiar, powered by the local Coven CLI.
+  - [Repository](https://github.com/OpenCoven/chat) · [Download Chat](https://github.com/OpenCoven/chat/releases)
 
-**[Coven Cave](https://github.com/OpenCoven/coven-cave)** · A desktop workspace for projects, local agent sessions, and familiar chats. [Download Cave ↗](https://github.com/OpenCoven/coven-cave/releases)
+- **Coven** · Launch coding agents in a local project, keep session state, and reconnect to the work.
+  - [Repository](https://github.com/OpenCoven/coven) · [Start a local session](https://docs.opencoven.ai/docs/guide/getting-started)
 
-**[Coven Chat](https://github.com/OpenCoven/chat)** · One ongoing conversation per familiar, powered by the local Coven CLI. [Download Chat ↗](https://github.com/OpenCoven/chat/releases)
-
-### 03 / Build at the terminal
-
-**[Coven](https://github.com/OpenCoven/coven)** · Launch coding agents in a local project, keep session state, and reconnect to the work. [Start a local session ↗](https://docs.opencoven.ai/docs/guide/getting-started)
-
-**[Coven Code](https://github.com/OpenCoven/coven-code)** · A Rust terminal interface for branching conversations and reviewing diffs, built on [Claurst](https://github.com/Kuberwastaken/claurst). [Browse terminal releases ↗](https://github.com/OpenCoven/coven-code/releases)
+- **Coven Code** · A Rust terminal interface for branching conversations and reviewing diffs, built on [Claurst](https://github.com/Kuberwastaken/claurst).
+  - [Repository](https://github.com/OpenCoven/coven-code) · [Browse terminal releases](https://github.com/OpenCoven/coven-code/releases)
 
 ## Also in the studio
 
