@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="116" viewBox="0 0 1000 116" role="img" aria-labelledby="title desc">
+<title id="title">Same receipt after restart</title><desc id="desc">In an isolated replay, the signed receipt reopened. The missing acknowledgment stayed unresolved.</desc>
+<rect x=".5" y="3.5" width="999" height="109" rx="15" fill="#201D28" stroke="#40394A"/>
+<path d="M31 13V103" stroke="#9A8ECD" stroke-opacity=".45"/>
+<circle cx="31" cy="35" r="5" fill="#9A8ECD"/>
+<g transform="translate(850 20) scale(1.12)" fill="none" stroke="#9A8ECD" stroke-opacity=".55" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M0 14h21l9 16h21l10-20h19m-50 20v17h42"/><circle cx="0" cy="14" r="2.5"/><circle cx="30" cy="30" r="3"/><circle cx="80" cy="10" r="2.5"/><circle cx="72" cy="47" r="2.5"/></g>
+<text x="65" y="31" font-family="monospace" font-size="13" font-weight="600" fill="#B3A7DC" letter-spacing="1.5">COMPASS / DEC 03</text>
+<text x="65" y="66" font-family="system-ui,sans-serif" font-size="30" font-weight="600" fill="#F4F1F7">Same receipt after restart</text>
+<text x="65" y="94" font-family="system-ui,sans-serif" font-size="17" font-weight="400" fill="#CEC8D6">The original receipt reopened; the missing acknowledgment stayed unresolved.</text>
+<text x="851" y="98" font-family="monospace" font-size="11" font-weight="600" fill="#B3A7DC" letter-spacing=".35">REPLAY EVIDENCE</text>
+</svg>

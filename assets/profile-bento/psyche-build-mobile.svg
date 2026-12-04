@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="178" viewBox="0 0 340 178" role="img" aria-labelledby="title desc">
+  <title id="title">Psyche Build</title>
+  <desc id="desc">Parallel coding agents. Separate Git worktrees.</desc>
+  <rect x="5.5" y="5.5" width="334" height="167" rx="16" fill="#19181D" stroke="#40394A"/>
+  <path d="M0 16H39V42H70M39 42V85H92M22 16V65H55" transform="translate(228 24)" fill="none" stroke="#9A8ECD" stroke-opacity=".16" stroke-width="1.25"/>
+  <text x="27" y="35" fill="#B3A7DC" font-family="monospace" font-size="12" letter-spacing="1.2">02 / DESKTOP</text>
+  <text x="27" y="76" fill="#F4F1F7" font-family="system-ui, sans-serif" font-weight="650" font-size="35">Psyche Build</text>
+  <text x="27" y="106" fill="#CEC8D6" font-family="system-ui, sans-serif" font-size="17"><tspan x="27">Parallel coding agents.</tspan><tspan x="27" dy="22">Separate Git worktrees.</tspan></text>
+  <path d="M27 152h20" stroke="#9A8ECD" stroke-width="2" stroke-linecap="round"/>
+</svg>

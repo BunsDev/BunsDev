@@ -8,5 +8,5 @@
   <text x="24" y="138" fill="#CEC8D6" font-family="system-ui, sans-serif" font-size="18"><tspan x="24" dy="0">I build OpenCoven for people who want AI</tspan><tspan x="24" dy="24">they can keep: familiars with a durable</tspan><tspan x="24" dy="24">identity, work you can inspect, and</tspan><tspan x="24" dy="24">permissions you control.</tspan><tspan x="24" dy="30">I care about what happens after the demo:</tspan><tspan x="24" dy="24">can you pick up the work tomorrow, see</tspan><tspan x="24" dy="24">what changed, and decide what happens next?</tspan></text>
   <path d="M24 302H456" stroke="#40394A"/>
   <text x="24" y="327" fill="#B3A7DC" font-family="system-ui, sans-serif" font-size="17" font-style="italic">Summon Dolls, not Marionnettes.</text>
-  <text x="456" y="353" text-anchor="end" fill="#B3A7DC" font-family="monospace" font-size="13" letter-spacing=".45">Explore OpenCoven ↗</text>
+  <text x="456" y="353" text-anchor="end" fill="#B3A7DC" font-family="monospace" font-size="13" letter-spacing=".45">Explore OpenCoven</text>
 </svg>

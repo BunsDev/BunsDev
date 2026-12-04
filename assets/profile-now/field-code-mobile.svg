@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="139" viewBox="0 0 480 139" role="img" aria-labelledby="title desc">
+<title id="title">v0.9.4 is live</title><desc id="desc">Published archives passed release smoke checks. Downstream app qualification is separate.</desc>
+<rect x=".5" y="3.5" width="479" height="132" rx="13" fill="#1B1920" stroke="#40394A"/>
+<path d="M25 13V126" stroke="#9A8ECD" stroke-opacity=".45"/>
+<circle cx="25" cy="34" r="4" fill="#9A8ECD"/>
+<g transform="translate(393 16) scale(.79)" fill="none" stroke="#9A8ECD" stroke-opacity=".38" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><rect x="0" y="2" width="78" height="47" rx="7"/><path d="M0 13h78M17 22l9 8-9 8m18 0h18"/><circle cx="8" cy="8" r="1"/><circle cx="13" cy="8" r="1"/></g>
+<text x="44" y="32" font-family="monospace" font-size="14" font-weight="600" fill="#B3A7DC" letter-spacing="1.5">COVEN CODE / DEC 03</text>
+<text x="44" y="66" font-family="system-ui,sans-serif" font-size="27" font-weight="600" fill="#F4F1F7">v0.9.4 is live</text>
+<text x="44" y="94" font-family="system-ui,sans-serif" font-size="18" font-weight="400" fill="#CEC8D6">Published archives passed release smoke checks.</text>
+<text x="44" y="116" font-family="system-ui,sans-serif" font-size="18" font-weight="400" fill="#CEC8D6">Downstream app qualification is separate.</text>
+
+</svg>

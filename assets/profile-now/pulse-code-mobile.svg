@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="84" viewBox="0 0 220 84" role="img" aria-labelledby="title desc">
+<title id="title">Coven Code</title><desc id="desc">Terminal workflow. Open GitHub commit history.</desc>
+<rect x="4" y="3.5" width="215.5" height="77" rx="11" fill="#201D28" stroke="#40394A"/>
+<path d="M164 21h29m-10 0v13h15" fill="none" stroke="#9A8ECD" stroke-opacity=".48" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="164" cy="21" r="2.7" fill="#9A8ECD"/>
+<circle cx="198" cy="34" r="2.7" fill="#9A8ECD"/>
+<text x="14" y="22" font-family="monospace" font-size="10.5" font-weight="600" fill="#B3A7DC" letter-spacing="1">02 / HISTORY</text>
+<text x="14" y="48" font-family="system-ui,sans-serif" font-size="20" font-weight="600" fill="#F4F1F7">Coven Code</text>
+<text x="14" y="69" font-family="system-ui,sans-serif" font-size="12" font-weight="400" fill="#CEC8D6">Terminal workflow</text>
+</svg>

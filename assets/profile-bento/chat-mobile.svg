@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="178" viewBox="0 0 500 178" role="img" aria-labelledby="title desc">
+  <title id="title">Coven Chat</title>
+  <desc id="desc">One ongoing conversation for each familiar.</desc>
+  <rect x="0.5" y="5.5" width="494" height="167" rx="16" fill="#19181D" stroke="#40394A"/>
+  <path d="M0 7H132V77H53L23 104V77H0ZM25 32H90M25 52H108" transform="translate(333 24)" fill="none" stroke="#9A8ECD" stroke-opacity=".24" stroke-width="1.25"/>
+  <text x="22" y="35" fill="#B3A7DC" font-family="monospace" font-size="12" letter-spacing="1.2">05 / CONVERSATION</text>
+  <text x="22" y="76" fill="#F4F1F7" font-family="system-ui, sans-serif" font-weight="650" font-size="35">Coven Chat</text>
+  <text x="22" y="106" fill="#CEC8D6" font-family="system-ui, sans-serif" font-size="17"><tspan x="22">One ongoing conversation</tspan><tspan x="22" dy="22">for each familiar.</tspan></text>
+  <path d="M22 152h20" stroke="#9A8ECD" stroke-width="2" stroke-linecap="round"/>
+</svg>

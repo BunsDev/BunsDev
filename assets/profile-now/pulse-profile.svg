@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="89" viewBox="0 0 500 89" role="img" aria-labelledby="title desc">
+<title id="title">BunsDev</title><desc id="desc">Profile &amp; portfolio. Open GitHub commit history.</desc>
+<rect x="4" y="3.5" width="495.5" height="82" rx="13" fill="#201D28" stroke="#40394A"/>
+<path d="M356 48h30l15-20h28l18 20h19m-65-20v31h32" fill="none" stroke="#9A8ECD" stroke-opacity=".48" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="356" cy="48" r="2.7" fill="#9A8ECD"/>
+<circle cx="466" cy="48" r="2.7" fill="#9A8ECD"/>
+<text x="22" y="24" font-family="monospace" font-size="12" font-weight="600" fill="#B3A7DC" letter-spacing="1">04 / HISTORY</text>
+<text x="22" y="53" font-family="system-ui,sans-serif" font-size="25" font-weight="600" fill="#F4F1F7">BunsDev</text>
+<text x="22" y="74" font-family="system-ui,sans-serif" font-size="14" font-weight="400" fill="#CEC8D6">Profile &amp; portfolio</text>
+</svg>

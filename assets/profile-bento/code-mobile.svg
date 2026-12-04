@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="178" viewBox="0 0 500 178" role="img" aria-labelledby="title desc">
+  <title id="title">Coven Code</title>
+  <desc id="desc">Branch conversations and review diffs in a Rust terminal.</desc>
+  <rect x="5.5" y="5.5" width="494" height="167" rx="16" fill="#19181D" stroke="#40394A"/>
+  <path d="M0 16H42V51H92M42 51V95H129M19 51V76H0" transform="translate(338 24)" fill="none" stroke="#9A8ECD" stroke-opacity=".24" stroke-width="1.25"/>
+  <text x="27" y="35" fill="#B3A7DC" font-family="monospace" font-size="12" letter-spacing="1.2">06 / TERMINAL</text>
+  <text x="27" y="76" fill="#F4F1F7" font-family="system-ui, sans-serif" font-weight="650" font-size="35">Coven Code</text>
+  <text x="27" y="106" fill="#CEC8D6" font-family="system-ui, sans-serif" font-size="17"><tspan x="27">Branch conversations and</tspan><tspan x="27" dy="22">review diffs in a Rust terminal.</tspan></text>
+  <path d="M27 152h20" stroke="#9A8ECD" stroke-width="2" stroke-linecap="round"/>
+</svg>
