@@ -1,0 +1,43 @@
+name: Refresh profile releases
+
+on:
+  schedule:
+    - cron: "27 10 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/profile-releases.yml
+      - scripts/refresh_profile_releases.py
+      - scripts/test_refresh_profile_releases.py
+
+permissions:
+  contents: read
+
+concurrency:
+  group: bunsdev-profile-releases
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'BunsDev/BunsDev' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+      - name: Verify release selection and fallback
+        run: python3 -m unittest discover -s scripts -p test_refresh_profile_releases.py
+      - name: Refresh from public GitHub releases
+        run: python3 scripts/refresh_profile_releases.py
+      - name: Publish when the displayed releases change
+        run: |
+          git add -- README.md assets/profile-releases/
+          if git diff --cached --quiet; then
+            echo "The release strip is current."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh profile release cards'
+          git push origin HEAD

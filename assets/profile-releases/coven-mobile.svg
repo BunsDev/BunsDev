@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="101" viewBox="0 0 240 101" role="img" aria-labelledby="title">
+<title id="title">Coven · v0.5.2 · STABLE · NOV 29, 2026</title>
+<rect x="0.5" y="3.5" width="235.5" height="94" rx="11" fill="#1B1920" stroke="#40394A"/>
+<g transform="translate(184 17) scale(0.68)" fill="none" stroke="#9A8ECD" stroke-width="1.2" stroke-opacity=".67" stroke-linecap="round" stroke-linejoin="round">
+<path d="M2 9h28l6-6h25v22H36l-6-6H2"/><circle cx="2" cy="9" r="1.8"/><circle cx="2" cy="19" r="1.8"/><circle cx="50" cy="14" r="2.5"/>
+</g>
+<text x="16" y="25" font-family="monospace" font-size="13" font-weight="650" fill="#B3A7DC">COVEN</text>
+<text x="16" y="59" font-family="system-ui,sans-serif" font-size="25" font-weight="650" fill="#F4F1F7">v0.5.2</text>
+<text x="16" y="83" font-family="monospace" font-size="12" font-weight="400" fill="#B3A7DC">STABLE · NOV 29, 2026</text>
+</svg>
