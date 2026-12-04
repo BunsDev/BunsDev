@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="72" viewBox="0 0 1000 72" role="img" aria-labelledby="title">
+<title id="title">Latest Obsessions</title>
+<rect x=".5" y=".5" width="999" height="71" rx="15" fill="#1C1A23" stroke="#40394A"/>
+<path d="M2 19v34" fill="none" stroke="#9A8ECD" stroke-width="2" stroke-linecap="round"/>
+<rect x="24" y="22" width="42" height="28" rx="7" fill="#2C2639"/>
+<text x="45" y="40.5" text-anchor="middle" font-family="monospace" font-size="13" font-weight="650" fill="#B3A7DC" letter-spacing=".7">03</text>
+<text x="85" y="47" font-family="system-ui,sans-serif" font-size="31" font-weight="650" letter-spacing="-.45" fill="#F4F1F7">Latest Obsessions</text>
+<path d="M676 36h161" fill="none" stroke="#9A8ECD" stroke-opacity=".30" stroke-width="1" stroke-dasharray="2 4" stroke-linecap="round"/>
+<g transform="translate(864 17) scale(1.04)" fill="none" stroke="#9A8ECD" stroke-width="1.3" stroke-opacity=".80" stroke-linecap="round" stroke-linejoin="round"><rect x="20" y="6" width="41" height="10" rx="2"/><rect x="65" y="6" width="20" height="10" rx="2"/><rect x="20" y="20" width="20" height="10" rx="2"/><rect x="44" y="20" width="41" height="10" rx="2"/><path d="M13 18H5m87 0h8"/></g>
+</svg>

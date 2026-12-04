@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="70" viewBox="0 0 480 70" role="img" aria-labelledby="title">
+<title id="title">Commit Pulse</title>
+<rect x=".5" y=".5" width="479" height="69" rx="12" fill="#1C1A23" stroke="#40394A"/>
+<path d="M2 19v32" fill="none" stroke="#9A8ECD" stroke-width="2" stroke-linecap="round"/>
+<rect x="16" y="21" width="32" height="28" rx="7" fill="#2C2639"/>
+<text x="32" y="39.5" text-anchor="middle" font-family="monospace" font-size="12" font-weight="650" fill="#B3A7DC" letter-spacing=".7">05</text>
+<text x="61" y="45" font-family="system-ui,sans-serif" font-size="28" font-weight="650" letter-spacing="-.45" fill="#F4F1F7">Commit Pulse</text>
+<path d="M317 35h42" fill="none" stroke="#9A8ECD" stroke-opacity=".30" stroke-width="1" stroke-dasharray="2 4" stroke-linecap="round"/>
+<g transform="translate(370 17) scale(.92)" fill="none" stroke="#9A8ECD" stroke-width="1.3" stroke-opacity=".80" stroke-linecap="round" stroke-linejoin="round"><path d="M5 27h95M20 27V10h32l12 17m-13-17h36"/><circle cx="20" cy="27" r="3"/><circle cx="46" cy="10" r="3"/><circle cx="66" cy="27" r="3"/><circle cx="87" cy="10" r="3"/></g>
+</svg>
