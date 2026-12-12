@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="116" viewBox="0 0 1000 116" role="img" aria-labelledby="title desc">
+<title id="title">A calmer Chat window</title><desc id="desc">Coven Chat, Dec 10. The v0.1.7 preview adds a rounded chat card and a collapsible familiar rail.</desc>
+<rect x=".5" y="3.5" width="999" height="109" rx="15" fill="#1B1920" stroke="#40394A"/>
+<path d="M31 13V103" stroke="#9A8ECD" stroke-opacity=".45"/>
+<circle cx="31" cy="35" r="5" fill="#9A8ECD"/>
+<g transform="translate(850 20) scale(1.12)" fill="none" stroke="#9A8ECD" stroke-opacity=".55" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><rect x="0" y="2" width="79" height="49" rx="7"/><rect x="6" y="8" width="67" height="10" rx="2"/><rect x="6" y="23" width="31" height="10" rx="2"/><rect x="42" y="23" width="31" height="10" rx="2"/><rect x="6" y="38" width="67" height="7" rx="2"/></g>
+<text x="65" y="31" font-family="monospace" font-size="13" font-weight="600" fill="#B3A7DC" letter-spacing="1.5">COVEN CHAT / DEC 10</text>
+<text x="65" y="66" font-family="system-ui,sans-serif" font-size="30" font-weight="600" fill="#F4F1F7">A calmer Chat window</text>
+<text x="65" y="94" font-family="system-ui,sans-serif" font-size="17" font-weight="400" fill="#CEC8D6">A rounded chat card and a collapsible familiar rail in the v0.1.7 preview.</text>
+<text x="851" y="98" font-family="monospace" font-size="11" font-weight="600" fill="#B3A7DC" letter-spacing=".35">PREVIEW NOTES</text>
+</svg>
