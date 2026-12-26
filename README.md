@@ -1,7 +1,6 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/coven-terminal.png">
-  <source type="image/webp" srcset="./assets/coven-terminal.webp">
-  <img src="./assets/coven-terminal.png" width="100%" alt="Val Alexander, founder of OpenCoven, builds agent systems, developer tools, and worlds you can explore. OpenCoven’s dragon breathes rainbow fire over a terminal banner reading AI that can stay.">
+  <source media="(max-width: 600px)" srcset="./assets/Silk-GitHub-Mobile.png">
+  <img src="./assets/Silk-GitHub.png" width="100%" alt="OpenCoven — AI that can stay.">
 </picture>
 
 <h2><picture><source media="(max-width: 600px)" srcset="assets/profile-headings/social-mobile.svg" /><img src="assets/profile-headings/social.svg" width="100%" alt="Find me" /></picture></h2>
